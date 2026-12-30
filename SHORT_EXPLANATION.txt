@@ -1,0 +1,1 @@
+The single most dangerous backup weakness is that SampleTech’s USB backup remains plugged into the file server. Ransomware that can encrypt the server may also encrypt or delete that attached backup, leaving no clean file-server copy. Disconnecting and rotating an encrypted off-site copy, then test-restoring it, is the immediate priority.
